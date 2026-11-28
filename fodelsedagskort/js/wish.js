@@ -1,4 +1,4 @@
-/* Wish: tolkar fri svensk text ("Farfar ska gå och fiska tre gånger…") till ett litet skript med nyckelord.
+/* Wish: tolkar fri svensk text ("Farfar skapar musik…", "Farmor pysslar hemma…") till ett litet skript med nyckelord.
    Ingen AI. Genererar även Block-, Lua- och Luau-text. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
@@ -20,9 +20,15 @@
     { id: 'sjunga', fn: 'sjunga', label: 'sjunga', emoji: '🎵', stems: ['sjung', 'sång', 'nynna'], block: 'sjunga', lua: 'sjunger' },
     { id: 'sova', fn: 'sova', label: 'ta en tupplur', emoji: '😴', stems: ['sov', 'vila', 'tupplur', 'lägga sig'], block: 'sova', lua: 'sover' },
     { id: 'cykla', fn: 'cykla', label: 'cykla', emoji: '🚲', stems: ['cykl'], block: 'cykla', lua: 'cyklar' },
-    { id: 'sticka', fn: 'sticka', label: 'sticka', emoji: '🧶', stems: ['stick', 'virka', 'sy$', 'pyssla'], block: 'sticka', lua: 'stickar' },
+    { id: 'sticka', fn: 'sticka', label: 'sticka', emoji: '🧶', stems: ['stick', 'virka', 'sy$'], block: 'sticka', lua: 'stickar' },
     { id: 'skratta', fn: 'skratta', label: 'skratta', emoji: '😄', stems: ['skratt', 'skämt', 'busa'], block: 'skratta', lua: 'skrattar' },
-    { id: 'spela', fn: 'spela', label: 'spela ett spel', emoji: '🎲', stems: ['spel', 'kort$', 'schack', 'pingis'], block: 'spela', lua: 'spelar' }
+    { id: 'spela', fn: 'spela', label: 'spela ett spel', emoji: '🎲', stems: ['spel$', 'spelkväll', 'kort$', 'kortspel', 'schack', 'pingis', 'brädspel'], block: 'spela', lua: 'spelar' },
+    { id: 'pyssla', fn: 'pyssla', label: 'pyssla', emoji: '✂️', stems: ['pyssl', 'hantverk'], block: 'pyssla', lua: 'pysslar' },
+    { id: 'klippa', fn: 'klippa', label: 'klippa', emoji: '✂️', stems: ['klipp', 'sax'], block: 'klippa', lua: 'klipper' },
+    { id: 'limma', fn: 'limma', label: 'limma', emoji: '🧴', stems: ['limma$', 'limmar', 'limmat', 'limmade', 'klistra', 'lim$'], block: 'limma', lua: 'limmar' },
+    { id: 'måla', fn: 'mala', label: 'måla', emoji: '🎨', stems: ['måla$', 'målar', 'målat', 'målade', 'pensel', 'färga'], block: 'måla', lua: 'målar' },
+    { id: 'dekorera', fn: 'dekorera', label: 'dekorera', emoji: '⭐', stems: ['dekor', 'pynta', 'utsmycka'], block: 'dekorera', lua: 'dekorerar' },
+    { id: 'musik', fn: 'musik', label: 'spela musik', emoji: '🎼', stems: ['musik', 'piano', 'gitarr', 'trumma', 'trummor', 'melodi', 'rytm', 'komponera', 'ackord', 'skapa musik', 'låt$', 'låten', 'låtar', 'takt$', 'takten', 'noterna', 'noter$'], block: 'spela musik', lua: 'spelar musik' }
   ];
   var CONDS = {
     regnar: { re: /regn/, text: 'det regnar' },

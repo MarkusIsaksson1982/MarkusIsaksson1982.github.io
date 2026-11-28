@@ -104,7 +104,7 @@
   K.screens.hub = function (main) {
     var s = K.state;
     var hero = h('div', { class: 'row' }, K.portrait('barn', 70, 100), h('div', {}, h('h2', { text: s.name ? 'Hej ' + s.name + '!' : 'Välj en bana' }), h('div', { class: 'muted', text: s.age ? 'Din figur är anpassad efter din ålder (' + s.age + ' år).' : 'Samla alla fyra stjärnorna – i valfri ordning.' })));
-    var defs = [['mamma', 'Mamma', '🌲 Skogspromenaden', 'Stigen, halkan och mellanmål'], ['pappa', 'Pappa', '☕ Pappa i slingan', 'Bygg ut hans rutiner'], ['farfar', 'Farfar', '🎣 Farfars önskan', 'Berätta vad han ska göra'], ['farmor', 'Farmor', '🧁 Farmors önskan', 'Berätta vad hon ska göra']];
+    var defs = [['mamma', 'Mamma', '🌲 Skogspromenaden', 'Stigen, halkan och mellanmål'], ['pappa', 'Pappa', '☕ Pappa i slingan', 'Bygg ut hans rutiner'], ['farfar', 'Farfar', '🎼 Farfar skapar musik', 'Bygg en rytm tillsammans'], ['farmor', 'Farmor', '✂️ Farmor pysslar hemma', 'Pyssla i rätt ordning']];
     var cards = defs.map(function (d) {
       var done = s.stars[d[0]];
       return h('button', { class: 'stage-card' + (done ? ' done' : ''), type: 'button', onclick: function () { K.go(d[0]); } }, K.portrait(d[0], 90, 110), h('b', { text: d[2] }), h('span', { class: 'muted', text: d[3] }), h('div', { text: done ? '⭐ Klar' : '☆' }));

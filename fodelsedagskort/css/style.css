@@ -102,3 +102,13 @@ summary{font-weight:800;cursor:pointer}
 .fish-hit{cursor:pointer}
 .big{font-size:1.6rem;font-weight:900}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+/* Rytmsevensare (Farfar) */
+.seq{display:flex;flex-direction:column;gap:4px;margin:.35rem 0 .6rem;overflow-x:auto}
+.seq-row{display:grid;grid-template-columns:4.4rem repeat(8,minmax(26px,1fr));gap:4px;align-items:center;min-width:0}
+.seq-lab{font-weight:800;font-size:.82rem;line-height:1.15}
+.seq-cell{aspect-ratio:1;min-height:28px;border:3px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;padding:0}
+.seq-cell.on{box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.seq-cell.play{outline:3px solid var(--yellow);position:relative;z-index:1}
+.seq-cell[disabled]{cursor:default;opacity:.95}
+.target-seq .seq-cell{min-height:22px;border-width:2px}
+@media(max-width:600px){.seq-row{grid-template-columns:3.6rem repeat(8,minmax(22px,1fr));gap:3px}.seq-lab{font-size:.72rem}}
