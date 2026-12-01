@@ -41,3 +41,11 @@ Tools: source review, curl of all 92 unique links/assets, Lighthouse 12 (mobile 
 
 ## Diff summary (branch `audit-2026-10-28`, not pushed)
 19 HTML files: meta description, OG tags, canonical, favicon, `rel="noopener"`, `<main>` landmarks, fCC profile link fix, viewport on the redirect stub. Plus this AUDIT.md. No visual or content-claim changes.
+
+
+## Quality pass — 2026-12-01/02
+
+- `/portfolio/` labelled the earned `/full-stack` certificate as "Certified Full Stack Developer (Beta)" under "New Curriculum". That name is the newer umbrella credential, which is not earned yet. The card is now "Full Stack (Legacy)" under its own heading; A2 and B1 sit under "English for Developers". The total remains 16. Application packs also use 16 (the "13 vs 16" note in finding 1 above is from October and is stale).
+- The "freeCodeCamp Profile" button still pointed at the Legacy Full Stack certificate (the profile URL `freecodecamp.org/fccfb1888e4-…` still 404s). The button and heading now say they are certificate pages. A public profile username is still a decision (finding 4).
+- Nested `<a>` tags on the cert cards (the "Underpins →" layer links inside the card link) were invalid HTML. Cards are now a wrapper with the certificate link and the layer links as siblings.
+- Certificate links were rechecked on 1 December 2026; all 16 returned 200. The March 2026 verification date on the page was updated.
